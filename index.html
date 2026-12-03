@@ -78,7 +78,7 @@ body{
 *{transition-property:color,background,border-color,opacity,filter,box-shadow;transition-duration:0.35s;transition-timing-function:ease}
 
 .container{
-  max-width:1100px;
+  max-width:1320px;
   margin:0 auto;
   padding:0 24px;
   min-height:100vh;
@@ -88,13 +88,13 @@ body{
 
 /* Header */
 header{
-  padding:28px 0 34px;
+  padding:34px 0 41px;
   display:flex;
   align-items:flex-start;
-  gap:16px;
+  gap:19px;
 }
 header h1{
-  font-size:16px;
+  font-size:19px;
   font-weight:700;
   letter-spacing:-0.01em;
   color:var(--text);
@@ -106,25 +106,25 @@ header h1{
   align-items:center;
 }
 .search-field{
-  width:160px;
-  padding:6px 48px 6px 10px;
+  width:192px;
+  padding:7px 58px 7px 12px;
   background:var(--surface);
   border:none;
-  border-radius:8px;
+  border-radius:10px;
   font-family:inherit;
-  font-size:12px;
+  font-size:14px;
   color:var(--text);
   outline:none;
   transition:width 0.3s, background 0.35s ease, color 0.35s ease;
 }
 .search-field:focus{
-  width:220px;
+  width:264px;
 }
 .search-field::placeholder{color:var(--text3)}
 .search-shortcut{
   position:absolute;
-  right:8px;
-  font-size:10px;
+  right:9px;
+  font-size:12px;
   color:var(--text3);
   pointer-events:none;
   display:flex;
@@ -133,10 +133,10 @@ header h1{
 }
 .search-shortcut kbd{
   background:var(--border);
-  padding:1px 5px;
+  padding:2px 6px;
   border-radius:3px;
   font-family:inherit;
-  font-size:9px;
+  font-size:11px;
   color:var(--text2);
 }
 /* Dimmed state for non-matching tools */
@@ -152,23 +152,22 @@ header h1{
   transition:opacity 0.25s ease;
 }
 
-/* Idea generator */
+/* Footer row: gem + last updated */
 .idea{
   display:flex;
-  align-items:flex-start;
-  gap:8px;
-  font-size:13px;
+  align-items:center;
+  gap:10px;
+  font-size:15px;
   font-weight:400;
   color:var(--text3);
   padding:28px 0 56px 0;
   line-height:1.5;
   position:relative;
 }
-#idea{max-width:700px}
 .gem-wrap{
   position:relative;
-  width:38px;
-  height:38px;
+  width:44px;
+  height:44px;
   flex-shrink:0;
   isolation:isolate;
   background:var(--bg);
@@ -176,8 +175,8 @@ header h1{
   overflow:hidden;
 }
 .idea-gem{
-  width:38px;
-  height:38px;
+  width:44px;
+  height:44px;
   flex-shrink:0;
   object-fit:cover;
   border-radius:3px;
@@ -187,39 +186,34 @@ header h1{
   left:0;
 }
 .gem-dark{mix-blend-mode:screen;opacity:1;filter:contrast(1.4) brightness(1.05) blur(0.02px);top:0;left:0;pointer-events:auto}
-.gem-light{mix-blend-mode:darken;opacity:0;width:53px;height:53px;left:-5px;top:-5px;filter:brightness(1.02);pointer-events:none}
+.gem-light{mix-blend-mode:darken;opacity:0;width:61px;height:61px;left:-6px;top:-6px;filter:brightness(1.02);pointer-events:none}
 html[data-theme="light"] .gem-dark{opacity:0;pointer-events:none}
 html[data-theme="light"] .gem-light{opacity:1;pointer-events:auto}
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) .gem-dark{opacity:0;pointer-events:none}
   :root:not([data-theme]) .gem-light{opacity:1;pointer-events:auto}
 }
-.idea-gem{cursor:pointer;transition:opacity 0.35s ease,transform 0.15s ease}
-.idea-gem:hover{transform:scale(1.1)}
-.idea-gem:active{transform:scale(0.9)}
-#idea{transition:opacity 0.25s ease}
 html[data-theme="light"] .gem-dark{opacity:0}
 html[data-theme="light"] .gem-light{opacity:1}
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) .gem-dark{opacity:0}
   :root:not([data-theme]) .gem-light{opacity:1}
 }
-#idea{}
 
 /* Category row */
 .category{
   display:flex;
   gap:0;
   padding:0;
-  margin-bottom:14px;
+  margin-bottom:17px;
 }
 .category-title{
-  width:140px;
+  width:168px;
   flex-shrink:0;
-  font-size:12px;
+  font-size:14px;
   font-weight:400;
   color:var(--text3);
-  padding-top:4px;
+  padding-top:5px;
   margin:0;
 }
 
@@ -227,7 +221,7 @@ html[data-theme="light"] .gem-light{opacity:1}
 .tools-grid{
   display:flex;
   flex-wrap:wrap;
-  gap:1px 14px;
+  gap:2px 17px;
   flex:1;
   align-items:center;
 }
@@ -235,8 +229,8 @@ html[data-theme="light"] .gem-light{opacity:1}
 .tool-card{
   display:inline-flex;
   align-items:center;
-  gap:5px;
-  padding:2px 0;
+  gap:6px;
+  padding:3px 0;
   text-decoration:none;
   color:var(--text2);
   transition:color 0.1s, opacity 0.25s ease;
@@ -252,9 +246,9 @@ html[data-theme="light"] .gem-light{opacity:1}
   background:var(--surface);
   border:1px solid var(--border);
   border-radius:12px;
-  padding:10px 13px;
-  max-width:320px;
-  font-size:13px;
+  padding:12px 15px;
+  max-width:360px;
+  font-size:14px;
   line-height:1.5;
   color:var(--text2);
   transition:opacity 0.15s ease;
@@ -265,8 +259,8 @@ html[data-theme="light"] .gem-light{opacity:1}
 }
 .tooltip.visible{opacity:1}
 .tooltip .tt-icon{
-  width:32px;
-  height:32px;
+  width:36px;
+  height:36px;
   border-radius:6px;
   flex-shrink:0;
   object-fit:contain;
@@ -295,7 +289,7 @@ html[data-theme="light"] .tooltip .tt-icon.invert-light{
 .tooltip .tt-meta{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
 .tooltip .tt-open{margin-left:auto;display:flex;gap:5px}
 .tooltip .tt-open kbd{
-  background:var(--border);padding:2px 7px;border-radius:4px;font-family:inherit;font-size:10px;color:var(--text3);
+  background:var(--border);padding:2px 7px;border-radius:4px;font-family:inherit;font-size:11px;color:var(--text3);
 }
 .tooltip .tt-open .shimmer{
   background:linear-gradient(90deg,#b197fc,#4dabf7,#f06595,#b197fc);
@@ -310,7 +304,7 @@ html[data-theme="light"] .tooltip .tt-icon.invert-light{
   100%{background-position:-200% 0}
 }
 .tooltip .tt-badge{
-  font-size:10px;
+  font-size:11px;
   color:var(--text2);
   background:var(--border);
   border-radius:4px;
@@ -319,8 +313,8 @@ html[data-theme="light"] .tooltip .tt-icon.invert-light{
 }
 
 .tool-favicon{
-  width:14px;
-  height:14px;
+  width:17px;
+  height:17px;
   border-radius:2px;
   flex-shrink:0;
   object-fit:contain;
@@ -347,7 +341,7 @@ html[data-theme="light"] .tool-favicon.invert-light{
 }
 
 .tool-name{
-  font-size:13px;
+  font-size:16px;
   font-weight:400;
   opacity:0;
   transition:opacity 0.6s ease;
@@ -367,10 +361,10 @@ html[data-theme="light"] .tool-favicon.invert-light{
 .theme-btn{
   background:none;
   border:none;
-  padding:5px 8px;
+  padding:6px 10px;
   border-radius:6px;
   font-family:inherit;
-  font-size:11px;
+  font-size:13px;
   color:var(--text3);
   cursor:pointer;
   transition:all 0.15s;
@@ -383,11 +377,9 @@ html[data-theme="light"] .tool-favicon.invert-light{
 
 /* Footer */
 .footer-text{
-  position:absolute;
-  right:0;
-  bottom:56px;
+  margin-left:auto;
   flex-shrink:0;
-  font-size:13px;
+  font-size:15px;
   font-weight:400;
   line-height:1.5;
   color:var(--text3);
@@ -408,20 +400,21 @@ html[data-theme="light"] .tool-favicon.invert-light{
 
 /* Scale up 20% for large displays (2560×1440+) */
 @media(min-width:2200px){
-  .container{max-width:1320px}
-  header h1{font-size:19px}
-  .search-field{width:192px;padding:7px 58px 7px 12px;font-size:14px;border-radius:10px}
-  .search-field:focus{width:264px}
-  .search-shortcut{font-size:12px}
-  .search-shortcut kbd{font-size:11px;padding:2px 6px}
-  .category{margin-bottom:17px}
-  .category-title{width:168px;font-size:14px}
-  .tools-grid{gap:1px 17px}
-  .tool-card{gap:6px;padding:3px 0}
-  .tool-favicon{width:17px;height:17px}
-  .tool-name{font-size:16px}
-  .theme-btn{font-size:13px;padding:6px 10px}
-  header{padding:34px 0 41px;gap:19px}
+  .container{max-width:1584px}
+  header h1{font-size:23px}
+  .search-field{width:230px;padding:8px 70px 8px 14px;font-size:17px;border-radius:12px}
+  .search-field:focus{width:317px}
+  .search-shortcut{font-size:14px}
+  .search-shortcut kbd{font-size:13px;padding:2px 7px}
+  .category{margin-bottom:20px}
+  .category-title{width:202px;font-size:17px}
+  .tools-grid{gap:2px 20px}
+  .tool-card{gap:7px;padding:4px 0}
+  .tool-favicon{width:20px;height:20px}
+  .tool-name{font-size:19px}
+  .theme-btn{font-size:15px;padding:7px 12px}
+  header{padding:41px 0 49px;gap:23px}
+  .idea,.footer-text{font-size:18px}
 }
 
 /* Effect canvas — fixed to bottom of viewport on desktop, relative on mobile */
@@ -468,8 +461,8 @@ html[data-theme="light"] .shader-wrap{
   .category-title{width:auto;font-size:15px}
   .tools-grid{gap:3px 16px}
   .tool-card{gap:6px;padding:3px 0}
-  .tool-favicon{width:18px;height:18px}
-  .tool-name{font-size:16px}
+  .tool-favicon{width:19px;height:19px}
+  .tool-name{font-size:17px}
   .idea{flex-wrap:wrap;padding:28px 0 0 0}
   .footer-text{position:static;display:block;width:100%;margin-top:12px;padding-bottom:0;mix-blend-mode:normal}
   .shader-wrap{position:relative;bottom:auto;height:15vh;margin-top:0}
@@ -650,7 +643,6 @@ html[data-theme="light"] .shader-wrap{
     <li><a href="https://excalidraw.com/">Excalidraw</a> — Open-source hand-drawn style whiteboard for quick diagrams and sketches.</li>
     <li><a href="https://www.figma.com/figjam/">FigJam</a> — Figma's collaborative whiteboard for brainstorming and planning.</li>
     <li><a href="https://miro.com/">Miro</a> — Collaborative online whiteboard for teams with extensive integrations.</li>
-    <li><a href="https://museapp.com/">Muse</a> — Spatial canvas app for deep thinking, research, and ideation on iPad and Mac.</li>
     <li><a href="https://www.tldraw.com/">tldraw</a> — Open-source infinite canvas whiteboard with a clean minimal interface.</li>
   </ul>
   <h2>Utility</h2>
@@ -663,19 +655,20 @@ html[data-theme="light"] .shader-wrap{
     <li><a href="https://ray.so/">Ray.so</a> — Beautiful code snippet image generator with syntax highlighting.</li>
     <li><a href="https://www.raycast.com/">Raycast</a> — Productivity launcher for Mac and Windows with extensions, snippets, and AI.</li>
     <li><a href="https://recordly.dev/">Recordly</a> — Open-source screen recorder for macOS, Windows, and Linux with auto-zoom and animated cursors.</li>
+    <li><a href="https://regex101.com/">regex101</a> — Build, test, and debug regular expressions with live matches and explanations for JavaScript, Python, PCRE, and more.</li>
     <li><a href="https://getsharex.com/">ShareX</a> — Open-source screen capture and file sharing tool for Windows.</li>
     <li><a href="https://jakearchibald.github.io/svgomg/">SVGOMG</a> — GUI for SVGO — optimizes and minifies SVG files in the browser.</li>
   </ul>
   <h2>Soundtrack</h2>
   <ul>
-    <li><a href="https://y2kradio.net/">Y2K Radio</a> — Atmospheric jungle, drum and bass, and breakbeat mixes with PSX-era gameplay visuals.</li>
+    <li><a href="https://y2kradio.net/">Dreamcast Radio</a> — Atmospheric jungle, drum and bass, and breakbeat mixes with PSX-era gameplay visuals.</li>
     <li><a href="https://musicforprogramming.net/">musicForProgramming</a> — Curated series of ambient and focus mixes designed for coding sessions.</li>
     <li><a href="https://radio.garden/">Radio Garden</a> — Interactive globe for exploring and listening to live radio stations worldwide.</li>
     <li><a href="https://somafm.com/">SomaFM</a> — Commercial-free, listener-supported internet radio with over 40 channels of hand-picked music.</li>
-    <li><a href="https://www.youtube.com/watch?v=AUQKjgKQF7w">Claude FM</a> — Music for thinking and building, curated by Claude.</li>
+    <li><a href="https://www.youtube.com/watch?v=tRsQsTMvPNg">Claude FM</a> — Music for thinking and building, curated by Claude.</li>
   </ul>
   </noscript>
-  <div class="idea" style="opacity:0;transition:opacity 0.6s ease"><span class="gem-wrap" style="opacity:0;transition:opacity 0.8s ease"><video class="idea-gem gem-dark" autoplay loop muted playsinline></video><video class="idea-gem gem-light" autoplay loop muted playsinline></video></span><span id="idea"></span><span class="footer-text">Grown by Orlock &middot; 2026</span></div>
+  <div class="idea" style="opacity:0;transition:opacity 0.6s ease"><span class="gem-wrap" style="opacity:0;transition:opacity 0.8s ease"><video class="idea-gem gem-dark" autoplay loop muted playsinline></video><video class="idea-gem gem-light" autoplay loop muted playsinline></video></span><span id="updated">Last updated <time datetime="2026-12-04">December 4, 2026</time></span><span class="footer-text">Grown by Orlock &middot; 2026</span></div>
 </div>
 <div class="shader-wrap" id="shaderWrap" style="opacity:0;transition:opacity 1.1s ease"><canvas id="shaderCanvas"></canvas></div>
 
@@ -817,7 +810,6 @@ const TOOLS = [
     { name: "Excalidraw", url: "https://excalidraw.com/", d: "Open-source hand-drawn style whiteboard for quick diagrams and sketches.", p: "Free", m: true },
     { name: "FigJam", url: "https://www.figma.com/figjam/", d: "Figma's collaborative whiteboard for brainstorming and planning.", p: "Free & Paid", m: true },
     { name: "Miro", url: "https://miro.com/", d: "Collaborative online whiteboard for teams with extensive integrations.", p: "Free & Paid", m: true },
-    { name: "Muse", url: "https://museapp.com/", d: "Spatial canvas app for deep thinking, research, and ideation on iPad and Mac.", p: "Paid" },
     { name: "tldraw", url: "https://www.tldraw.com/", d: "Open-source infinite canvas whiteboard with a clean minimal interface.", p: "Free", m: true },
   ]},
   { cat: "Utility", tools: [
@@ -830,14 +822,15 @@ const TOOLS = [
     { name: "Raycast", url: "https://www.raycast.com/", d: "Productivity launcher for Mac and Windows with extensions, snippets, and AI.", p: "Free & Paid", m: true },
     { name: "Recordly", url: "https://recordly.dev/", d: "Open-source screen recorder for macOS, Windows, and Linux with auto-zoom and animated cursors.", p: "Free" },
     { name: "ShareX", url: "https://getsharex.com/", d: "Open-source screen capture and file sharing tool for Windows.", p: "Free" },
+    { name: "regex101", url: "https://regex101.com/", d: "Build, test, and debug regular expressions with live matches and explanations for JavaScript, Python, PCRE, and more.", p: "Free" },
     { name: "SVGOMG", url: "https://jakearchibald.github.io/svgomg/", d: "GUI for SVGO — optimizes and minifies SVG files in the browser.", p: "Free" },
   ]},
   { cat: "Soundtrack", sort: false, tools: [
-    { name: "Y2K Radio", url: "https://y2kradio.net/", d: "Atmospheric jungle, drum and bass, and breakbeat mixes with PSX-era gameplay visuals.", p: "Free" },
+    { name: "Dreamcast Radio", url: "https://y2kradio.net/", d: "Atmospheric jungle, drum and bass, and breakbeat mixes with PSX-era gameplay visuals.", p: "Free" },
     { name: "musicForProgramming", url: "https://musicforprogramming.net/", d: "Curated series of ambient and focus mixes designed for coding sessions.", p: "Free" },
     { name: "Radio Garden", url: "https://radio.garden/", d: "Interactive globe for exploring and listening to live radio stations worldwide.", p: "Free" },
     { name: "SomaFM", url: "https://somafm.com/", d: "Commercial-free, listener-supported internet radio with over 40 channels of hand-picked music.", p: "Free" },
-    { name: "Claude FM", url: "https://www.youtube.com/watch?v=AUQKjgKQF7w", d: "Music for thinking and building, curated by Claude.", p: "Free" },
+    { name: "Claude FM", url: "https://www.youtube.com/watch?v=tRsQsTMvPNg", d: "Music for thinking and building, curated by Claude.", p: "Free" },
   ]},
 ];
 
@@ -855,7 +848,7 @@ const DIRECT_FAVICONS = {
 
 // Per-URL favicon overrides (when one entry on a host needs a different icon)
 const URL_FAVICONS = {
-  'https://www.youtube.com/watch?v=AUQKjgKQF7w': '/claude-favicon.ico',
+  'https://www.youtube.com/watch?v=tRsQsTMvPNg': '/claude-favicon.ico',
 };
 
 // Sites with broken favicons — show first letter on a neutral background
@@ -888,7 +881,7 @@ function getFaviconUrl(url, name) {
 const DARK_FAVICONS = new Set([
   'recent.design','www.bezi.com','splice.com','zed.dev',
   'www.hudsandguis.com','interfaceingame.com','www.clo3d.com',
-  'www.depthkit.tv','museapp.com','tldraw.com','github.com',
+  'www.depthkit.tv','tldraw.com','github.com',
   'www.sidefx.com','derivative.ca',
   'www.fmod.com','localsend.org','arc.net',
   'cables.gl','www.tldraw.com','excalidraw.com',
@@ -944,7 +937,7 @@ requestAnimationFrame(()=>{requestAnimationFrame(()=>{
     }, delay);
     delay += 45;
   });
-  // 3. Idea generator + footer (text only, gems load later)
+  // 3. Last updated + footer (text only, gems load later)
   setTimeout(()=>{ document.querySelector('.idea').style.opacity='1'; }, delay);
   // 4. Load gems after content is visible
   setTimeout(()=>{
@@ -957,239 +950,6 @@ requestAnimationFrame(()=>{requestAnimationFrame(()=>{
   // 5. Shader — last
   setTimeout(()=>{ document.getElementById('shaderWrap').style.opacity='1'; }, delay + 200);
 })});
-
-// --- Idea generator ---
-const IDEAS=[
-"Use Figma + Claude Code to build a browser extension that analyzes any website's spacing system and generates a clean design token file you can drop into your codebase.",
-"Combine Spline + Rive + Claude Code to create a 3D product configurator where users rotate, customize, and export assets, deployed as a single-page app with no backend.",
-"Use Blender + gltfjsx + Claude Code to build a procedural terrain generator that turns elevation data into an interactive WebGL landscape with flythrough camera controls.",
-"Connect ElevenLabs + Claude Code to build a podcast website that auto-generates episode pages with AI voice summaries, waveform visualizers, and chapter markers from RSS.",
-"Use Figma MCP + Claude Code to build a CLI that reads your Figma file, diffs it against your React codebase, and generates a pull request with the visual changes.",
-"Combine TouchDesigner + Claude Code to create a real-time concert visual system that reacts to audio input and outputs to LED walls via NDI protocol.",
-"Use Paper + Claude Code to prototype a mobile banking app with working micro-interactions, then export the entire component library as production React Native code.",
-"Build a multiplayer creative coding arena with Theatre.js + Claude Code, users write shaders in split-screen, vote on results, and the winner's shader becomes the site background.",
-"Use Cavalry + Lottie Creator + Claude Code to build a motion design pipeline that converts After Effects-style keyframes into optimized Lottie files with a single CLI command.",
-"Combine Polycam + Three.js + Claude Code to build a web app that lets real estate agents scan a room with their phone and instantly publish an interactive 3D walkthrough.",
-"Use Excalidraw + Claude Code to build a whiteboard-to-wireframe tool that converts hand-drawn boxes and arrows into a working HTML prototype with proper CSS grid layout.",
-"Build a generative album cover tool with ShaderToy + Suno + Claude Code, enter a genre and mood, get AI-generated music with a matching real-time WebGL visual.",
-"Use Figma + Penpot + Claude Code to build a design system migration tool that converts Figma components to Penpot format while preserving variants, styles, and auto-layout.",
-"Combine cables.gl + ElevenLabs + Claude Code to create an interactive audio-reactive website where the visuals respond to AI-narrated content as users scroll.",
-"Use Raycast + Claude Code to build a developer launcher extension that searches your entire design system, previews components, and copies import statements in one keystroke.",
-"Build a CSS art generator with Claude Code that takes any SVG icon and recreates it using only box-shadows, gradients, and pseudo-elements, no images, fully scalable.",
-"Use Houdini + Claude Code to build a procedural architecture tool that generates parametric building facades from a set of rules and exports them as optimized glTF meshes.",
-"Combine Framer + Claude Code to create a personal website that adapts its layout, typography, and color scheme based on the visitor's local time, weather, and device.",
-"Use Miro MCP + Claude Code to build a meeting bot that joins your calls, transcribes discussions, and auto-populates a Miro board with sticky notes organized by topic.",
-"Build a real-time font pairing tool with Claude Code that takes a headline typeface and instantly generates 10 body font recommendations with live preview and contrast scores.",
-"Use KIRI Engine + Claude Code to build a street-view-style web app for museums, scan galleries with your phone and publish a navigable 3D gaussian splat exhibit online.",
-"Combine Rive + Claude Code to build an interactive onboarding flow where animated characters respond to user input in real time, with branching paths and state persistence.",
-"Use tldraw + Claude Code to create a diagram-to-infrastructure tool, draw your cloud architecture on a whiteboard and generate working Terraform configs from the shapes.",
-"Build a competitive design benchmark with Figma MCP + Claude Code that scores websites on typography, spacing, color contrast, and interaction quality against 500 top sites.",
-"Use Spline + Claude Code to build a physics-based portfolio where each project is a 3D object on a table, visitors can grab, toss, and stack them with mouse or touch.",
-"Combine FMOD + Claude Code to build an adaptive soundtrack engine for web apps that crossfades between audio layers based on scroll position, time spent, and user actions.",
-"Use Blender + Claude Code to create a parametric furniture designer, adjust dimensions with sliders, preview in AR via WebXR, and export manufacturing-ready files.",
-"Build an AI design review bot with Figma MCP + Claude Code that comments on your Figma frames with specific feedback on alignment, hierarchy, and WCAG compliance.",
-"Use NodeToy + Claude Code to build a shader curriculum, an interactive website where each lesson lets students edit GLSL live with AI hints and visual output.",
-"Combine Depthkit + Three.js + Claude Code to build a volumetric video player for the web that streams holographic recordings with real-time lighting and camera controls.",
-
-// --- Focus & digital wellbeing ---
-"Build a browser extension that replaces infinite scroll with a calm end-of-feed screen showing how long you've been browsing and suggesting one offline activity nearby.",
-"Create a 'reading mode' app that strips any webpage to pure text, queues articles offline, and locks your phone from other apps until you finish or give up.",
-"Build a focus timer that silently records which tabs and apps you actually used during a work session, then visualizes your real attention pattern, no manual tracking needed.",
-"Design a browser that only lets you open three tabs at a time, if you want a fourth, you must bookmark or close one, forcing intentional browsing.",
-"Create a 'slow internet' mode toggle that adds artificial 2-second delays to social media loads but keeps work tools instant, making doomscrolling feel tedious by design.",
-"Build a personal feed curator that learns which articles you actually finish reading vs. abandon, and gradually filters your feeds to match your real interests, not your impulse clicks.",
-"Design a notification batching layer for phones that holds all non-urgent alerts and delivers them in a single digest three times a day at times you choose.",
-"Build a 'context switch cost' tracker for developers that measures how long it takes to regain focus after each interruption and visualizes cumulative lost time per week.",
-"Create a shared focus room app where remote teams join a silent video room, cameras on, mics off, to feel co-present during deep work, with a gentle bell at break time.",
-"Design a knowledge capture tool that watches what you read, highlight, and bookmark across the web, then auto-generates a weekly personal knowledge newsletter summarizing what you actually learned.",
-"Build an app that detects when you're re-reading the same paragraph or re-watching the same 15 seconds of video, signs of lost focus, and gently nudges you to take a break.",
-"Create a browser extension that tracks how many times per day you open a site out of habit vs. intent, and shows your 'autopilot score' to build awareness.",
-"Design a writing environment that hides everything you've written until you finish, no re-reading, no editing mid-flow, then reveals the full text when you hit a word count goal.",
-"Build a 'link parking lot', paste any URL and it quarantines it for 24 hours before you can open it, filtering out impulse clicks and keeping only links you still care about.",
-
-// --- Finding friends & socialization ---
-"Build a hyperlocal interest-matching app that connects people within walking distance who share a niche hobby, not dating, just 'someone nearby also builds mechanical keyboards.'",
-"Create a 'third place' finder that maps quiet cafes, libraries, co-working spots, and public spaces near you rated by noise level, plug availability, and how welcome solo visitors feel.",
-"Design a platform where people post one real question they're stuck on, coding, life, creative, and get matched with one person who's solved that exact problem, for a 15-minute call.",
-"Build a 'neighborhood noticeboard' app, post that you need help moving a couch, want a running buddy, or are giving away tomatoes from your garden, scoped to a 1km radius.",
-"Create an app that matches people who recently moved to a new city with long-time locals willing to share a coffee and give honest neighborhood advice.",
-"Design a group activity launcher, pick an activity (hiking, board games, language practice), a time, and a max group size, the app fills the group from nearby interested strangers.",
-"Build a skill-swap marketplace, offer what you know (guitar, Python, sourdough) and request what you want to learn, matched locally for in-person sessions, no money involved.",
-"Create a 'lonely but don't want to talk about it' app that simply shows how many people nearby also opened the app in the last hour, a quiet reminder you're not alone.",
-"Design a co-cooking app where strangers in the same neighborhood cook the same recipe simultaneously on a shared video call, then eat together virtually.",
-"Build an introverts-first social app where the only interaction is asynchronous, leave a voice note about your day at a specific park bench, and the next visitor hears it.",
-"Create a platform for 'parallel socializing', find someone to sit in the same cafe and work quietly side by side, no conversation required, just shared presence.",
-"Design a pen-pal matching service for adults, handwritten letters only, matched by age, interests, and the desire to slow down and write to a real person.",
-"Build an app for parents that matches families with kids the same age in the same neighborhood for spontaneous playdates, low-friction, no planning overhead.",
-"Create a 'walk and talk' app that pairs two strangers for a 30-minute walk in the same park, matched by pace, language, and one shared interest topic.",
-"Design a community library app for physical objects, lend your drill, borrow a cake pan, share a tent, building trust and connection through neighborhood resource sharing.",
-"Build a platform where elderly people can offer mentorship sessions to young professionals, not career coaching, but life advice and perspective, free, human, and intergenerational.",
-
-// --- Travel during conflict & unpredictability ---
-"Build a real-time border status tracker that aggregates wait times, closure reports, visa-on-arrival changes, and traveler-submitted updates for every land border crossing worldwide.",
-"Create a travel safety layer that overlays a world map with real-time conflict zones, protest areas, natural disaster risks, and embassy locations, updated hourly from open-source intelligence.",
-"Design a 'plan B' travel app that monitors your booked itinerary and automatically suggests alternative routes, airports, and border crossings if conditions deteriorate along your path.",
-"Build a decentralized accommodation network for displaced travelers, verified hosts in safe areas who offer emergency stays when flights cancel or borders close unexpectedly.",
-"Create an offline-first travel companion app that caches maps, translation, emergency phrases, embassy contacts, and local emergency numbers, works fully without internet.",
-"Design a traveler mutual-aid platform where people currently in the same disrupted area (flight cancellation, border closure, natural disaster) can find each other and coordinate.",
-"Build an app that monitors airline and embassy announcements for a specific country and sends push alerts when evacuation flights, emergency consular services, or repatriation options open.",
-"Create a 'conflict-aware routing' engine for overland travelers that calculates the safest path between two cities, avoiding active conflict zones, with daily route re-optimization.",
-"Design a digital 'go bag' app, pre-loaded with your passport scans, insurance info, emergency contacts, blood type, allergies, and embassy details, accessible offline and shareable via QR.",
-"Build a translation app specifically for border crossings and checkpoints, pre-loaded with phrases like 'I am a civilian,' 'I need medical help,' 'Here are my documents' in 50 languages.",
-"Create a real-time flight alternative finder that, when your flight cancels, instantly searches trains, buses, ferries, and car-shares to the same destination across all providers.",
-"Design a 'safe corridor' mapping tool that shows verified safe travel routes through unstable regions, crowdsourced by NGOs, journalists, and recent travelers.",
-"Build a nomad insurance comparison tool that accounts for conflict zones, pandemic restrictions, and political instability, showing which policies actually cover real modern risks.",
-"Create a traveler check-in network, solo travelers set a schedule ('check in every 12 hours'), and if they miss one, the app alerts their emergency contacts with last known location.",
-"Design an app for refugees and displaced people that shows the nearest available shelter, food distribution, medical aid, legal help, and connectivity points on an offline map.",
-
-// --- Developer problems ---
-"Build a CLI tool that watches your git history and detects when you're yak-shaving, if you've touched 10+ files across 5+ directories without a commit, it asks what you're actually trying to do.",
-"Create a dependency health dashboard that scores every package in your project by maintenance activity, security history, bus factor, and whether the maintainer is mass-mass-mass-mass-mass-mass- mass-mass-mass-mass-deprecated everything.",
-"Design a 'code context' saver, when you stop working mid-task, it snapshots your open files, cursor positions, terminal history, and a voice note, so you can resume perfectly tomorrow.",
-"Build an onboarding tool for new developers that reads a codebase and generates an interactive guided tour, 'start here, this calls that, this is why this exists.'",
-"Create a local-first API mock server that records real API responses once, then replays them offline, no more 'the staging server is down' blocking your frontend work.",
-"Design a 'tech debt thermometer' for repos, scans TODOs, suppressed linting rules, skipped tests, and old dependencies, then shows a single temperature score over time.",
-"Build a tool that watches your CI pipeline and learns which tests are flaky, auto-retries only those, and surfaces a weekly report of tests that need real fixes, not just re-runs.",
-"Create a changelog generator that reads your commits and PRs and writes user-facing release notes, not 'fixed bug in auth.ts' but 'Login now works on Safari.'",
-"Design a developer environment bootstrapper, clone a repo and it auto-detects the stack, installs dependencies, sets up local databases, and runs the project in under 60 seconds.",
-"Build a migration risk analyzer that, before you run a database migration, simulates it against a snapshot of production data and shows exactly which rows would be affected.",
-"Create a 'who knows this code' tool, for any file or function, it shows who wrote it, who reviewed it, who last touched it, and who's online right now to answer questions.",
-"Design a PR review load balancer that tracks how many reviews each team member has pending and auto-assigns new PRs to the least burdened reviewer with relevant expertise.",
-"Build a secrets scanner that runs before every commit and checks for API keys, tokens, passwords, and private URLs, with zero config, supporting 200+ secret formats.",
-"Create a visual diff tool for UI components, renders before/after screenshots of every changed component in a PR and shows them side-by-side, catching visual regressions automatically.",
-"Design a 'deploy confidence' score, aggregates test coverage, error rates, recent incident history, and day-of-week risk to tell you whether now is a good time to ship.",
-"Build an error budget tracker that connects to your monitoring, tracks SLO burn rate, and automatically freezes deployments when the budget is exhausted, no human judgment needed.",
-"Create a documentation freshness checker that compares docs to actual code behavior, flags stale or incorrect docs, and opens PRs with suggested updates.",
-"Design a local performance profiler for web apps that runs Lighthouse on every route after each commit and shows a performance trend line, catching regressions before they reach production.",
-"Build an open-source license compliance checker that scans your dependency tree and flags any license combination that would prevent you from shipping commercially.",
-"Create a 'meeting cost' calculator for developers, tracks meeting hours per sprint and shows the dollar cost based on team salaries, making the hidden tax on productivity visible.",
-
-// --- Human & societal problems ---
-"Build a civic issue reporter that lets residents photograph problems (potholes, broken lights, graffiti), auto-categorizes them, and routes reports to the correct municipal department.",
-"Create a mental health check-in app that asks one simple question per day, 'How heavy does today feel, 1 to 5?', and over months shows patterns, triggers, and trends without clinical jargon.",
-"Design a prescription price comparison tool that shows the cost of any medication at every pharmacy within 10km, including generic alternatives and manufacturer discount programs.",
-"Build a 'where's my money going' app for people who've never budgeted, connects to their bank, categorizes spending automatically, and shows one insight per week, not a spreadsheet.",
-"Create a voter information tool that, given your address, shows every upcoming election, every candidate, their positions in plain language, and your nearest polling station.",
-"Design a food waste reduction app for neighborhoods, restaurants and grocery stores post surplus food at closing time, and nearby residents claim it for free or a fraction of the price.",
-"Build an accessibility audit tool for physical spaces, users report wheelchair access, elevator availability, braille signage, and quiet rooms, building a crowd-sourced accessibility map.",
-"Create a water quality tracker that aggregates public data, user-submitted test results, and news reports to show tap water safety scores for any address.",
-"Design a 'rights at work' chatbot that answers employment law questions in plain language, 'Can my boss do this?', customized to your country, state, and employment type.",
-"Build a noise pollution mapper that uses phone microphones (with consent) to build a real-time city noise map, helping people find quiet streets, parks, and neighborhoods.",
-"Create a free legal document generator for common life events, rental agreements, wills, small claims filings, with jurisdiction-specific templates and plain-language explanations.",
-"Design a community emergency preparedness app that maps who in your building has first aid training, who has a generator, and who needs help evacuating, built before disaster strikes.",
-"Build a caregiver coordination tool for families caring for an aging parent, shared medication schedules, doctor appointment tracking, and task delegation without the guilt of group chats.",
-"Create a grief support matching platform, connect people who've experienced the same type of loss (parent, child, partner, pet) for peer support, with no therapist paywall.",
-"Design an organ donation status checker and registry tool that works across countries, showing your current status, letting you update it, and educating on the process.",
-"Build an air quality forecast app that predicts tomorrow's air quality for your location and suggests whether to exercise outdoors, keep windows open, or use a mask.",
-"Create a tool that explains medical test results in plain language, upload your bloodwork PDF and it highlights what's normal, what's not, and what questions to ask your doctor.",
-"Design a menstrual health tracker that's genuinely private, all data stays on-device, never uploaded, never sold, with cycle predictions, symptom logging, and shareable doctor reports.",
-"Build a hearing test app that runs a clinical-grade audiogram through headphones and tracks hearing changes over time, catching gradual loss before you notice it yourself.",
-"Create a local democracy dashboard that tracks how your city council representatives voted on every issue, their attendance records, and upcoming agenda items you can comment on.",
-
-// --- Geo-demographic & housing ---
-"Build a 'cost of living reality check' tool, enter two cities and it shows the actual difference in rent, groceries, transport, healthcare, and taxes, not just an index number.",
-"Create a housing discrimination detector that analyzes rental listings for coded language and compares approval rates across demographics using public fair housing data.",
-"Design a 'should I move' calculator that weighs salary difference, cost of living, climate, healthcare access, safety, and social infrastructure for any two locations worldwide.",
-"Build a gentrification early-warning system that tracks rent increases, new business types, demographic shifts, and building permits to show which neighborhoods are changing fast.",
-"Create a rural connectivity mapper that shows actual internet speeds, cell coverage, nearest hospital, and nearest grocery store for any rural address, helping remote workers evaluate small-town life.",
-"Design an immigrant integration toolkit, local language courses, bureaucratic checklists, community group finder, and a timeline of which documents to file when, customized by country.",
-"Build a climate migration risk tool that overlays sea level rise projections, wildfire risk zones, extreme heat forecasts, and flood plains onto a housing search map.",
-"Create a school comparison tool for parents that goes beyond test scores, showing class sizes, teacher retention, after-school programs, safety reports, and parent reviews.",
-"Design a neighborhood walkability auditor, walk any route with your phone and it auto-logs sidewalk conditions, crosswalk safety, lighting, and shade coverage, building a pedestrian infrastructure map.",
-"Build a 'quiet neighborhoods' finder that aggregates noise complaints, flight paths, highway proximity, and nightlife density to help noise-sensitive people find peaceful places to live.",
-
-// --- Digital identity & privacy ---
-"Build a personal data inventory tool that scans your email for every service you've ever signed up for and shows which ones still have your data, with one-click deletion requests.",
-"Create a privacy score card for apps, before you install, see exactly what data it collects, who it shares with, and how it compares to alternatives in the same category.",
-"Design a 'digital will' tool, specify who gets access to which accounts if something happens to you, with encrypted instructions delivered to designated contacts.",
-"Build a GDPR/CCPA request automator, enter a company name and it generates and sends a legally valid data deletion or access request on your behalf.",
-"Create a family data protection dashboard, see what data your kids' school apps, game platforms, and social media are collecting, and manage consent in one place.",
-
-// --- Education & skills ---
-"Build a micro-apprenticeship platform where professionals offer 2-hour shadowing sessions, a plumber, a surgeon, a pilot, so people can explore careers before committing.",
-"Create an 'explain it to me like I'm from a different field' tool, paste any technical text and select your background (designer, nurse, farmer) and it translates the jargon.",
-"Design a skills gap analyzer that reads job listings in your target role and compares them to your resume, showing exactly which skills to learn and the fastest free resources.",
-"Build a peer teaching marketplace where anyone can teach a 30-minute lesson on what they know, no credentials required, rated by usefulness, completely free.",
-"Create a 'learn from mistakes' platform where professionals anonymously share their biggest career mistakes and what they'd do differently, searchable by industry and role.",
-"Design a spaced repetition system for non-academic skills, cooking techniques, car maintenance, first aid steps, that sends practice reminders at scientifically optimal intervals.",
-
-// --- Health & wellbeing ---
-"Build a sleep environment optimizer that uses your phone's sensors to measure room temperature, light, noise, and humidity, then suggests specific changes backed by sleep research.",
-"Create a hydration tracker that uses your weight, activity level, climate, and caffeine intake to calculate personalized water needs, not generic '8 glasses a day' advice.",
-"Design a chronic pain journal that tracks pain levels, weather, food, sleep, and activity, then uses pattern recognition to surface your personal triggers after 30 days of data.",
-"Build a medication interaction checker, enter all your medications, supplements, and common foods and it flags dangerous combinations your doctor might have missed.",
-"Create a 'body literacy' app that teaches people to read their own vital signs, what resting heart rate variations mean, when blood pressure numbers matter, what skin changes to watch.",
-"Design a therapist matching tool that goes beyond insurance and location, matching on communication style, specialization, demographic preference, and session format (walk, talk, art).",
-"Build a posture awareness tool for desk workers that uses your laptop camera (locally, never uploaded) to detect slouching patterns and suggests micro-exercises at your worst times of day.",
-"Create a sunlight exposure tracker, monitors how much natural light you get daily via phone sensors and correlates it with your mood and energy logs over time.",
-
-// --- Financial literacy & access ---
-"Build a 'financial jargon decoder', paste any loan agreement, insurance policy, or bank statement and it highlights the parts that actually matter and flags predatory terms.",
-"Create a micro-savings visualizer that shows what skipping one small daily expense would compound to in 1, 5, and 10 years, making abstract savings feel concrete.",
-"Design a freelancer tax helper that tracks income by client, estimates quarterly taxes in real time, and reminds you to set aside the right amount before you spend it.",
-"Build a 'bill negotiation script generator', enter your internet, insurance, or phone bill and it generates a specific call script with competing prices to help you negotiate lower rates.",
-"Create a subscription audit tool that finds recurring charges across all your payment methods, shows total monthly spend, and lets you cancel directly from one dashboard.",
-
-// --- Climate & environment ---
-"Build a personal carbon footprint tracker that connects to your real data, flights, energy bills, grocery receipts, not estimates, actual measured impact with specific reduction suggestions.",
-"Create a 'repair vs. replace' calculator for household items, enter the product and issue, and it shows repair cost estimates, nearby repair shops, and environmental cost of replacement.",
-"Design a local foraging guide app that uses GPS and season to show what edible plants, mushrooms, and herbs grow near you, with photo identification and safety warnings.",
-"Build a household energy waste detector that analyzes your smart meter data and identifies which appliances are using power when they shouldn't be, vampire loads, inefficient cycles, peak-rate usage.",
-"Create a clothing lifecycle tracker, scan the barcode when you buy clothes, log each wear, and see your true cost-per-wear, making you think twice about impulse purchases.",
-
-// --- Aging & elder care ---
-"Build a simplified phone interface for elderly parents, large buttons, favorite contacts, medication reminders, and an SOS feature, installed remotely by their children.",
-"Create a 'daily proof of life' app, an elderly person taps one button each morning, and if they don't, their emergency contact gets an alert after a configurable delay.",
-"Design a senior-friendly grocery delivery comparison tool, shows prices across services with large text, simple categories, and reorder buttons for their usual items.",
-"Build a falls risk assessment tool that uses phone motion sensors during normal walking to detect gait changes that predict fall risk, alerting family members early.",
-"Create a voice-first email and messaging app for elderly people who can't see small screens, they speak messages, the app transcribes and sends, and reads replies aloud.",
-
-// --- Conflict & crisis ---
-"Build a family reunification board for disaster and conflict zones, people post 'looking for' and 'I'm safe' notices searchable by name, last known location, and photo.",
-"Create a mesh networking chat app that works without internet or cell towers, phones form ad-hoc networks via Bluetooth and WiFi Direct for communication during infrastructure collapse.",
-"Design an evidence preservation tool for human rights, securely timestamp and encrypt photos and videos of incidents with location proof, stored in a tamper-proof distributed system.",
-"Build a 'sanctions checker' for ordinary people, enter a country or entity and see current trade, travel, and financial sanctions in plain language, so you don't accidentally violate them.",
-"Create a crisis currency tool that shows real-time parallel market exchange rates, nearby currency exchange points, and which foreign currencies are currently accepted locally.",
-"Design a 'safe route to school' mapper for conflict zones, parents and teachers mark dangerous areas, unexploded ordnance, and checkpoints, building a community-verified safe path.",
-"Build a power outage survival toolkit app, offline guides for water purification, food preservation without refrigeration, basic first aid, and manual communication methods.",
-"Create a cross-border document translator that takes a photo of any official document (birth certificate, diploma, medical record) and produces a certified-format translation for immigration purposes.",
-
-// --- Loneliness & belonging ---
-"Build a 'Sunday dinner' app where solo dwellers in the same city sign up to host or join a home-cooked group meal, matched by dietary preferences and neighborhood.",
-"Create a mourning companion app for people going through loss, not therapy, not social media, just a quiet daily prompt to write one memory, visible only to them.",
-"Design a 'new in town' map layer, newcomers pin themselves, locals pin welcoming spots, and the app facilitates the first awkward coffee meeting with conversation starter suggestions.",
-"Build a voice journaling app that asks you one question per day, records your spoken answer, and after a year creates a private audio time capsule of your own voice and thoughts.",
-"Create a 'random acts of kindness' coordinator for neighborhoods, suggest small tasks (shovel a neighbor's walk, leave flowers at a door) and track community kindness without requiring credit.",
-"Design a language exchange platform specifically for refugees, pairing them with native speakers of their new country's language for daily 10-minute practice calls.",
-
-// --- Accessibility & inclusion ---
-"Build a real-time sign language interpreter overlay for video calls, translates between sign language and spoken language using on-device AI, making every meeting accessible.",
-"Create a color-blind design validator, paste any URL and it simulates how the page looks under every type of color vision deficiency, with specific fix suggestions.",
-"Design a restaurant menu accessibility tool, photograph any menu and it reads it aloud, translates it, highlights allergens, and estimates calories, all on-device.",
-"Build a public transit accessibility tracker, users report real-time elevator outages, broken ramps, and overcrowded accessible spaces, so wheelchair users can plan reliable routes.",
-"Create a captioning quality rater for streaming platforms, crowdsource ratings of subtitle accuracy, timing, and description quality so deaf viewers can choose well-captioned content.",
-
-// --- Creativity & expression ---
-"Build a 'creative block breaker' that gives you a weird, specific, time-boxed creative constraint, 'Draw your commute using only triangles in 4 minutes', and archives your streaks.",
-"Create a collaborative world-building platform where strangers co-create a fictional universe, each person adds one location, character, or rule per day, and the world grows organically.",
-"Design a music memory map, pin songs to locations on a map where you heard them or where they remind you of, building a personal geography of sound.",
-"Build a typewriter mode for any text input on your computer, monospaced font, keystroke sounds, no delete key, no copy-paste, forcing first-draft momentum.",
-"Create a time capsule app, write a letter to your future self, seal it with a date (1 month, 1 year, 10 years), and it delivers at the exact moment, with the context of when you wrote it.",
-];
-const ideaEl=document.getElementById('idea');
-let lastIdea=-1;
-function showIdea(){
-  let idx;
-  do{idx=Math.floor(Math.random()*IDEAS.length)}while(idx===lastIdea);
-  lastIdea=idx;
-  ideaEl.textContent=IDEAS[idx];
-}
-function cycleIdea(){
-  ideaEl.style.opacity='0';
-  setTimeout(()=>{showIdea();ideaEl.style.opacity='1';},250);
-}
-showIdea();
-document.querySelectorAll('.idea-gem').forEach(g=>g.addEventListener('click',cycleIdea));
 
 document.addEventListener('mousedown', e => {
   const sf = document.getElementById('searchField');

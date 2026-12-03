@@ -139,7 +139,6 @@ Website: https://thegardencode.com/
 - Excalidraw (https://excalidraw.com/) — Open-source hand-drawn style whiteboard for quick diagrams and sketches. Free. MCP.
 - FigJam (https://www.figma.com/figjam/) — Figma's collaborative whiteboard for brainstorming and planning. Free & Paid. MCP.
 - Miro (https://miro.com/) — Collaborative online whiteboard for teams with extensive integrations. Free & Paid. MCP.
-- Muse (https://museapp.com/) — Spatial canvas app for deep thinking, research, and ideation on iPad and Mac. Paid.
 - tldraw (https://www.tldraw.com/) — Open-source infinite canvas whiteboard with a clean minimal interface. Free. MCP.
 
 ## Utility
@@ -151,12 +150,13 @@ Website: https://thegardencode.com/
 - Ray.so (https://ray.so/) — Beautiful code snippet image generator with syntax highlighting. Free.
 - Raycast (https://www.raycast.com/) — Productivity launcher for Mac and Windows with extensions, snippets, and AI. Free & Paid. MCP.
 - Recordly (https://recordly.dev/) — Open-source screen recorder for macOS, Windows, and Linux with auto-zoom and animated cursors. Free.
+- regex101 (https://regex101.com/) — Build, test, and debug regular expressions with live matches and explanations for JavaScript, Python, PCRE, and more. Free.
 - ShareX (https://getsharex.com/) — Open-source screen capture and file sharing tool for Windows. Free.
 - SVGOMG (https://jakearchibald.github.io/svgomg/) — GUI for SVGO — optimizes and minifies SVG files in the browser. Free.
 
 ## Soundtrack
-- Y2K Radio (https://y2kradio.net/) — Atmospheric jungle, drum and bass, and breakbeat mixes with PSX-era gameplay visuals. Free.
+- Dreamcast Radio (https://y2kradio.net/) — Atmospheric jungle, drum and bass, and breakbeat mixes with PSX-era gameplay visuals. Free.
 - musicForProgramming (https://musicforprogramming.net/) — Curated series of ambient and focus mixes designed for coding sessions. Free.
 - Radio Garden (https://radio.garden/) — Interactive globe for exploring and listening to live radio stations worldwide. Free.
 - SomaFM (https://somafm.com/) — Commercial-free, listener-supported internet radio with over 40 channels of hand-picked music. Free.
-- Claude FM (https://www.youtube.com/watch?v=AUQKjgKQF7w) — Music for thinking and building, curated by Claude. Free.
+- Claude FM (https://www.youtube.com/watch?v=tRsQsTMvPNg) — Music for thinking and building, curated by Claude. Free.
