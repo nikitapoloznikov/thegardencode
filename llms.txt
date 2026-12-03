@@ -73,12 +73,6 @@ Website: https://thegardencode.com/
 - Warp (https://www.warp.dev/) — Agentic development terminal with a built-in coding agent, plus cloud infrastructure for running agents. Free & Paid. MCP.
 - Zed (https://zed.dev/ai) — Fast, open-source code editor built for agentic workflows with any model or agent. Free & Paid. MCP.
 
-## Interface
-- Figma (https://figma.com) — Collaborative interface design tool with prototyping and dev mode. Free & Paid. MCP.
-- Framer (https://www.framer.com/) — No-code website builder with design-tool-level creative control. Free & Paid. MCP.
-- Penpot (https://penpot.app/) — Open-source design and prototyping tool that works in the browser. Free. MCP.
-- Rive (https://rive.app) — Interactive 2D and 3D engine and editor for building games, apps, and animated UI. Free & Paid. MCP.
-
 ## Visual
 - cables (https://cables.gl/) — Browser-based visual programming tool for creating interactive WebGL content. Free.
 - Grainrad (https://grainrad.com/) — WebGPU-powered ASCII, dithering, and retro effects in the browser at 60fps. Free.
@@ -102,6 +96,7 @@ Website: https://thegardencode.com/
 - Lottie Creator (https://lottiefiles.com/lottie-creator) — Visual editor for creating and editing Lottie animations. Free & Paid. MCP.
 - Lottielab (https://www.lottielab.com/) — Design tool for creating lightweight Lottie and dotLottie animations. Free & Paid.
 - Motion (https://motion.dev/) — Production-ready animation library for React, JavaScript, and Vue, formerly Framer Motion. Free & Paid.
+- Rive (https://rive.app) — Interactive 2D and 3D engine and editor for building games, apps, and animated UI. Free & Paid. MCP.
 - Theatre.js (https://www.theatrejs.com/) — Open-source animation library and visual editor for JS and Three.js. Free.
 
 ## Audio
