@@ -5,30 +5,32 @@
 Website: https://thegardencode.com/
 
 ## Inspiration
-- 60fps (https://60fps.design/) — Curated gallery of smooth, high-performance web animations. Free.
+- 60fps (https://60fps.design/) — Real UI animations from top iOS apps, recorded and broken down frame by frame. Free.
+- Are.na (https://www.are.na/) — Open-source platform for collaborative research, bookmarking, and visual idea mapping. Free & Paid.
 - Awwwards (https://www.awwwards.com/) — Web design awards platform showcasing the best digital experiences. Free & Paid.
+- before.click (https://before.click/) — Curated gallery of App Store screenshot designs from top iOS apps. Free.
+- Coolest Gallery (https://coolest.gallery/) — Gallery of standout design work across web, product, graphic, motion, and game design, with a jury-judged award. Free.
 - Cosmos (https://www.cosmos.so/) — Visual bookmarking tool for designers to collect and organize references. Free & Paid.
-- Curated Design (https://www.curated.design/) — Hand-picked collection of outstanding web design inspiration. Free.
+- Curated Design (https://curated.design/) — Hand-picked collection of outstanding web design inspiration. Free.
 - D1S1 (https://d1s1.com/) — Curated design inspiration across digital and print media. Free.
 - Design Spells (https://www.designspells.com/) — Catalog of delightful micro-interactions and UI details from real products. Free.
 - Game UI Database (https://www.gameuidatabase.com/) — Searchable archive of screenshots from game user interfaces. Free.
-- Godly (https://godly.website/) — Curated gallery of the best web design inspiration, updated daily. Free.
 - HUDS+GUIS (https://www.hudsandguis.com/) — Reference library of fictional UI and HUD designs from film and games. Free.
 - Interface In Game (https://interfaceingame.com/) — Collection of in-game UI screenshots organized by game and element. Free.
 - Layers (https://layers.to/explore) — Design community for sharing and discovering creative work. Free.
-- loadmo.re (https://loadmo.re/) — Curated gallery of website loading animations and transitions. Free.
+- loadmo.re (https://loadmo.re/) — Curated archive of distinctive mobile websites and unconventional mobile-first design. Free.
 - Minimal Gallery (https://minimal.gallery/) — Collection of minimal, clean website designs for inspiration. Free.
-- Minimum (https://mnmm.xyz/) — Gallery of visually striking and experimental website designs. Free.
 - Mobbin (https://mobbin.com/) — Extensive library of real mobile and web app UI patterns. Free & Paid.
 - Pinterest (https://pinterest.com/) — Visual discovery platform for collecting and organizing ideas. Free. MCP.
 - Rebrand (https://www.rebrand.gallery/) — Showcase of notable brand identity redesigns and visual evolutions. Free.
+- Recent (https://recent.design/) — Curated gallery of the best web, interface, branding, and motion design, updated daily. Formerly Godly. Free.
 - Saaspo (https://saaspo.com/) — Curated collection of the best SaaS website designs. Free.
 - SearchSystem (https://searchsystem.co/) — Design reference archive spanning graphic, product, and digital design. Free & Paid.
 - SEESAW (https://www.seesaw.website/) — Curated gallery of immersive and interactive website experiences. Free.
-- Supahero (https://www.supahero.io/) — Gallery of hero sections and above-the-fold website designs. Free.
+- Supahero (https://supahero.io/) — Gallery of hero sections and above-the-fold website designs. Free.
 
 ## Components
-- 21st.dev (https://21st.dev/) — AI-powered component registry for React with copy-paste code. Free & Paid. MCP.
+- 21st.dev (https://21st.dev/) — Library of 12,000+ React and Tailwind components, templates, and shadcn themes, installable by you or your AI agent. Free & Paid. MCP.
 - Component Gallery (https://component.gallery/) — Collection of real-world UI component examples from design systems. Free.
 - Cursify (https://cursify.vercel.app/) — Library of custom cursor effects and animations for websites. Free.
 - Fancy Components (https://www.fancycomponents.dev/) — Collection of animated React components with beautiful interactions. Free.
@@ -36,78 +38,85 @@ Website: https://thegardencode.com/
 - Motion Primitives (https://motion-primitives.com/) — Open-source animated React components built with Framer Motion. Free.
 - NumberFlow (https://number-flow.barvian.me/) — React component for smooth, animated number transitions. Free.
 - React Bits (https://www.reactbits.dev/) — Curated collection of animated React components ready to copy-paste. Free. MCP.
+- Spell UI (https://spell.sh/) — Large collection of high-quality React components for design engineers, ready to copy and paste. Free. MCP.
+- UImaxxing (https://uimaxx.ing/) — Copy-paste components and templates for the agentic era: prompt bars, agent chats, trading UIs, and dot-matrix loaders. Free & Paid.
 
 ## Code
+- Agentation (https://www.agentation.com/) — Visual annotation tool that converts UI feedback into structured context for AI coding agents. Free.
 - Aider (https://aider.chat/) — Open-source AI pair programming tool that works in your terminal. Free. MCP.
 - Bolt.new (https://bolt.new/) — AI-powered full-stack web app builder that runs entirely in the browser. Free & Paid. MCP.
 - ChatGPT Canvas (https://openai.com/index/introducing-canvas/) — Collaborative coding and writing surface inside ChatGPT. Paid.
-- Claude Code (https://claude.com/product/claude-code) — Agentic CLI tool for coding with Claude directly in your terminal. Paid. MCP.
-- Cline (https://cline.bot/) — Autonomous AI coding agent as a VS Code extension. Free. MCP.
+- Claude Code (https://claude.com/product/claude-code) — Anthropic's agentic coding tool that reads your codebase, edits files, and runs commands from your terminal or IDE. Paid. MCP.
+- Claude Code Cheat Sheet (https://cc.storyfox.cz/) — Quick reference for Claude Code commands, shortcuts, and workflows. Free.
+- Cline (https://cline.bot/) — Open-source AI coding agent with Plan/Act modes for your editor and terminal. Free. MCP.
 - cmux (https://cmux.com/) — Native macOS terminal for managing multiple AI coding agents with notifications and context. Free. MCP.
-- Codex (https://openai.com/codex/) — OpenAI's cloud-based coding agent for autonomous task execution. Paid. MCP.
-- Continue (https://www.continue.dev/) — Open-source AI code assistant for VS Code and JetBrains. Free. MCP.
-- Cursor (https://www.cursor.com/) — AI-first code editor built on VS Code with deep model integration. Free & Paid. MCP.
+- Codex (https://openai.com/codex/) — OpenAI's coding agent for features, refactors, and reviews, in the cloud, your terminal, or your IDE. Paid. MCP.
+- Cursor (https://cursor.com/) — AI code editor with coding agents you can hand whole tasks to. Free & Paid. MCP.
+- Devin Desktop (https://devin.ai/desktop) — Cognition's AI code editor and command center for local and cloud agents. Formerly Windsurf. Free & Paid. MCP.
 - Ghostty (https://ghostty.org/) — Fast, native terminal emulator built with Zig for macOS and Linux. Free. MCP.
-- GitHub Copilot (https://github.com/features/copilot) — AI pair programmer that suggests code inline as you type. Free & Paid. MCP.
+- GitHub Copilot (https://github.com/features/copilot) — AI coding agent that works in your editor, terminal, and on GitHub, from issue to pull request. Free & Paid. MCP.
 - Google AI Studio (https://aistudio.google.com/) — Google's web IDE for prototyping with Gemini models, multimodal prompts, and API access. Free & Paid. MCP.
 - Kimi (https://www.kimi.com/) — AI assistant from Moonshot AI with long-context reasoning and strong coding capabilities. Free & Paid.
 - Lovable (https://lovable.dev/) — AI full-stack engineer that builds production web apps from prompts. Free & Paid. MCP.
-- MCP Market (https://mcpmarket.com/) — Marketplace and directory for discovering and sharing MCP servers and tools. Free. MCP.
-- Open Claw (https://openclaw.ai/) — Open-source personal AI assistant that runs locally and works across apps and browsers. Free. MCP.
-- OpenAI Codex (https://openai.com/codex/) — Cloud-based AI coding agent that runs tasks in a sandbox. Paid. MCP.
+- MCP Market (https://mcpmarket.com/) — Directory for discovering and sharing MCP servers and agent skills. Free. MCP.
+- Open Claw (https://openclaw.ai/) — Open-source personal AI assistant that runs on your machine and works from any chat app. Free. MCP.
+- Paradev (https://paradev.com/) — Open-source workspace for running Claude Code, Codex, and other agents in parallel, locally or in the cloud. Formerly Superset. Free & Paid.
 - Playwright (https://playwright.dev/) — Cross-browser end-to-end testing and automation framework by Microsoft. Free. MCP.
-- Replit (https://replit.com/) — Browser-based IDE with AI-assisted coding and instant deployment. Free & Paid. MCP.
-- Stitch (https://stitch.withgoogle.com/) — Google's AI-powered design tool for creating and iterating on visual designs. Free. MCP.
+- React Router (https://reactrouter.com/) — Declarative routing library for React with nested routes and data loading. Free.
+- Replit (https://replit.com/) — Browser-based platform where an AI agent builds and deploys apps for you. Free & Paid. MCP.
+- Stitch (https://stitch.google.com/) — Google's AI design tool that generates mobile and web UIs from prompts. Free. MCP.
 - Superpowers (https://github.com/obra/superpowers) — Composable skills system for coding agents — structured workflow from brainstorming to code review with TDD, subagent dispatch, and git worktrees. Free.
-- v0 by Vercel (https://v0.dev/) — AI tool that generates React UI from text prompts and images. Free & Paid. MCP.
-- Warp (https://www.warp.dev/) — Modern terminal with AI command search, blocks, and collaboration. Free & Paid. MCP.
-- Windsurf (https://codeium.com/windsurf) — AI-powered code editor with agentic coding flows. Free & Paid. MCP.
-- Zed (https://zed.dev/agentic) — High-performance code editor with built-in AI assistant. Free. MCP.
+- Tailwind CSS (https://tailwindcss.com/) — Utility-first CSS framework for building custom designs without leaving your HTML. Free.
+- v0 by Vercel (https://v0.app/) — Vercel's AI assistant for designing, iterating on, and shipping full-stack web apps. Free & Paid. MCP.
+- Vite (https://vite.dev/) — Lightning-fast frontend build tool with instant hot module replacement. Free.
+- Warp (https://www.warp.dev/) — Agentic development terminal with a built-in coding agent, plus cloud infrastructure for running agents. Free & Paid. MCP.
+- Zed (https://zed.dev/ai) — Fast, open-source code editor built for agentic workflows with any model or agent. Free & Paid. MCP.
 
 ## Interface
 - Figma (https://figma.com) — Collaborative interface design tool with prototyping and dev mode. Free & Paid. MCP.
 - Framer (https://www.framer.com/) — No-code website builder with design-tool-level creative control. Free & Paid. MCP.
 - Penpot (https://penpot.app/) — Open-source design and prototyping tool that works in the browser. Free. MCP.
-- Rive (https://rive.app) — Interactive animation tool for creating runtime graphics for apps and web. Free & Paid. MCP.
+- Rive (https://rive.app) — Interactive 2D and 3D engine and editor for building games, apps, and animated UI. Free & Paid. MCP.
 
 ## Visual
-- Bitspace (https://bitspace.sh/) — Node-based visual programming environment for creative coding. Free.
 - cables (https://cables.gl/) — Browser-based visual programming tool for creating interactive WebGL content. Free.
+- Grainrad (https://grainrad.com/) — WebGPU-powered ASCII, dithering, and retro effects in the browser at 60fps. Free.
+- Ideogram (https://ideogram.ai/) — AI image generator with strong typography and text rendering in generated visuals. Free & Paid.
+- Luma AI (https://lumalabs.ai/) — AI creative agents and Ray video models for generating video, images, and audio. Free & Paid. MCP.
 - Midjourney (https://www.midjourney.com/) — AI image generation tool that creates detailed visuals from text prompts. Paid. MCP.
 - Nodes (https://nodes.io/) — Visual canvas for creative coding, data visualization, and generative art. Paid.
 - NodeToy (https://nodetoy.co/) — Visual shader editor for creating GPU shaders without code. Free & Paid.
 - Paper (https://paper.design/) — Professional design tool for composing interfaces on a 2D canvas. Free. MCP.
-- Ideogram (https://ideogram.ai/) — AI image generator with strong typography and text rendering in generated visuals. Free & Paid.
 - Recraft (https://www.recraft.ai/) — AI design tool for generating and editing vector and raster graphics with precise style control. Free & Paid.
 - ShaderToy (https://www.shadertoy.com/) — Community platform for creating and sharing GLSL fragment shaders. Free. MCP.
-- Sora (https://sora.chatgpt.com/) — OpenAI's AI model for generating realistic videos from text descriptions. Paid. MCP.
-- TouchDesigner (https://derivative.ca/) — Node-based visual programming platform for real-time interactive media. Free & Paid. MCP.
 - Topaz Studio (https://www.topazlabs.com/studio) — AI-powered photo and video enhancement suite for upscaling, denoising, and sharpening. Paid.
+- TouchDesigner (https://derivative.ca/) — Node-based visual programming platform for real-time interactive media. Free & Paid. MCP.
 - Unicorn.studio (https://www.unicorn.studio/) — No-code WebGL editor for creating interactive visual effects for websites. Free & Paid.
 
 ## Motion
-- Cavalry (https://cavalry.scenegroup.co/) — Procedural 2D motion graphics and animation application. Paid. MCP.
+- Cavalry (https://cavalry.studio/) — Professional real-time procedural 2D animation and motion design app, free for individuals. Free. MCP.
 - Easing Editor (https://animejs.com/easing-editor) — Visual editor for creating custom CSS and JS animation easing curves. Free.
 - Easing Functions (https://easings.net/) — Cheat sheet of common easing functions with visual previews and code. Free.
 - Jitter (https://jitter.video/) — Browser-based motion design tool for creating animated content. Free & Paid.
 - Lottie Creator (https://lottiefiles.com/lottie-creator) — Visual editor for creating and editing Lottie animations. Free & Paid. MCP.
 - Lottielab (https://www.lottielab.com/) — Design tool for creating lightweight Lottie and dotLottie animations. Free & Paid.
+- Motion (https://motion.dev/) — Production-ready animation library for React, JavaScript, and Vue, formerly Framer Motion. Free & Paid.
 - Theatre.js (https://www.theatrejs.com/) — Open-source animation library and visual editor for JS and Three.js. Free.
 
 ## Audio
-- ElevenLabs (https://elevenlabs.io/) — AI voice synthesis and cloning platform for realistic speech generation. Free & Paid. MCP.
+- ElevenLabs (https://elevenlabs.io/) — AI voice generation, cloning, and voice agents platform for realistic speech. Free & Paid. MCP.
 - FMOD (https://www.fmod.com/) — Adaptive audio middleware for games and interactive applications. Free & Paid.
-- Splice (https://splice.com/features/sounds) — Royalty-free sample library and music production marketplace. Paid.
+- Splice (https://splice.com/sounds) — Royalty-free sample library and music production marketplace. Paid.
 - Suno (https://suno.com/) — AI music generation tool that creates full songs from text prompts. Free & Paid. MCP.
 
 ## 3D
-- Bezi (https://www.bezi.com/) — Collaborative 3D design tool for creating interactive spatial interfaces. Free & Paid.
+- Bezi (https://www.bezi.com/) — AI assistant for Unity and Unreal Engine game development that works inside your project. Free & Paid.
 - Blender (https://www.blender.org/) — Free, open-source 3D creation suite for modeling, animation, and rendering. Free. MCP.
 - Houdini (https://www.sidefx.com/) — Procedural 3D software for VFX, simulation, and technical art. Free & Paid. MCP.
 - Hunyuan3D (https://3d.hunyuan.tencent.com/) — Tencent's AI model for generating 3D assets from text and images. Free & Paid.
 - Spline (https://spline.design/) — Browser-based 3D design tool with real-time collaboration and web export. Free & Paid. MCP.
 - Three.js (https://threejs.org/) — Open-source JavaScript 3D library for rendering interactive WebGL graphics in the browser. Free. MCP.
-- Womp (https://womp.com/) — Intuitive browser-based 3D modeling tool with smooth clay-like sculpting. Free & Paid.
+- Womp (https://womp.com/) — Browser-based 3D modeling with clay-like sculpting, AI generation, and on-demand 3D printing. Free & Paid.
 
 ## glTF
 - gltfjsx (https://github.com/pmndrs/gltfjsx) — CLI tool that converts glTF models into declarative React Three Fiber JSX. Free.
@@ -117,14 +126,13 @@ Website: https://thegardencode.com/
 ## Fashion
 - CLO (https://www.clo3d.com/) — 3D garment design and simulation software for fashion industry. Paid. MCP.
 - Marvelous Designer (https://www.marvelousdesigner.com/) — 3D clothing simulation tool used in games, film, and fashion. Paid.
-- Style3D (https://www.linctex.com/) — Digital fashion platform for 3D garment design and virtual fitting. Paid.
+- Style3D (https://www.style3d.com/) — Digital fashion platform for 3D garment design and virtual fitting. Paid.
 
 ## Volumetric
 - Depthkit (https://www.depthkit.tv/) — Volumetric video capture system for creating 3D holograms. Paid.
-- KIRI Engine (https://www.kiriengine.app/) — Mobile 3D scanning app using photogrammetry for creating 3D models. Free & Paid.
-- Luma AI (https://lumalabs.ai/interactive-scenes) — AI-powered 3D capture and reconstruction from photos and video. Free & Paid. MCP.
-- Polycam (https://poly.cam/) — LiDAR and photogrammetry 3D scanning app for iOS and web. Free & Paid.
-- RealityScan (https://www.unrealengine.com/en-US/realityscan) — Free photogrammetry app by Epic for scanning objects into 3D models. Free.
+- KIRI Engine (https://www.kiriengine.app/) — 3D scanning app for iPhone, Android, and web with photogrammetry, LiDAR, and Gaussian Splatting. Free & Paid.
+- Polycam (https://poly.cam/) — AI 3D scanning app for LiDAR and photogrammetry capture, floor plans, and CAD exports. Free & Paid.
+- RealityScan (https://www.realityscan.com/) — Epic's photogrammetry app for turning photos into 3D models on mobile and desktop. Free & Paid.
 - SuperSplat Editor (https://superspl.at/editor) — Browser-based editor for viewing and editing 3D Gaussian Splats. Free.
 
 ## Whiteboard
@@ -141,11 +149,14 @@ Website: https://thegardencode.com/
 - OKLCH Color Picker (https://oklch.com/) — Perceptually uniform color picker using the OKLCH color space. Free.
 - Parsec (https://parsec.app/) — Ultra-low latency remote desktop streaming for work and gaming. Free & Paid.
 - Ray.so (https://ray.so/) — Beautiful code snippet image generator with syntax highlighting. Free.
-- Raycast (https://www.raycast.com/) — Productivity launcher for macOS with extensions, snippets, and AI. Free & Paid. MCP.
-- Recordly (https://recordly.dev/) — Lightweight macOS screen recorder for quick captures and demos. Free & Paid.
-- RegExr (https://regexr.com/) — Online tool for learning, building, and testing regular expressions. Free.
+- Raycast (https://www.raycast.com/) — Productivity launcher for Mac and Windows with extensions, snippets, and AI. Free & Paid. MCP.
+- Recordly (https://recordly.dev/) — Open-source screen recorder for macOS, Windows, and Linux with auto-zoom and animated cursors. Free.
 - ShareX (https://getsharex.com/) — Open-source screen capture and file sharing tool for Windows. Free.
 - SVGOMG (https://jakearchibald.github.io/svgomg/) — GUI for SVGO — optimizes and minifies SVG files in the browser. Free.
 
-## Emoji
-- MakeEmoji (https://makeemoji.com/) — Tool for creating custom animated emoji and stickers. Free & Paid.
+## Soundtrack
+- Y2K Radio (https://y2kradio.net/) — Atmospheric jungle, drum and bass, and breakbeat mixes with PSX-era gameplay visuals. Free.
+- musicForProgramming (https://musicforprogramming.net/) — Curated series of ambient and focus mixes designed for coding sessions. Free.
+- Radio Garden (https://radio.garden/) — Interactive globe for exploring and listening to live radio stations worldwide. Free.
+- SomaFM (https://somafm.com/) — Commercial-free, listener-supported internet radio with over 40 channels of hand-picked music. Free.
+- Claude FM (https://www.youtube.com/watch?v=AUQKjgKQF7w) — Music for thinking and building, curated by Claude. Free.
