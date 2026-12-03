@@ -559,6 +559,7 @@ html[data-theme="light"] .shader-wrap{
     <li><a href="https://playwright.dev/">Playwright</a> — Cross-browser end-to-end testing and automation framework by Microsoft.</li>
     <li><a href="https://reactrouter.com/">React Router</a> — Declarative routing library for React with nested routes and data loading.</li>
     <li><a href="https://replit.com/">Replit</a> — Browser-based platform where an AI agent builds and deploys apps for you.</li>
+    <li><a href="https://www.superlogical.com/rex">Rex</a> — Modern terminal from the makers of Ghostty that makes every machine feel local, on Mac, iPhone, iPad, Windows, and Linux.</li>
     <li><a href="https://stitch.google.com/">Stitch</a> — Google's AI design tool that generates mobile and web UIs from prompts.</li>
     <li><a href="https://github.com/obra/superpowers">Superpowers</a> — Composable skills system for coding agents — structured workflow from brainstorming to code review with TDD, subagent dispatch, and git worktrees.</li>
     <li><a href="https://tailwindcss.com/">Tailwind CSS</a> — Utility-first CSS framework for building custom designs without leaving your HTML.</li>
@@ -637,13 +638,6 @@ html[data-theme="light"] .shader-wrap{
     <li><a href="https://poly.cam/">Polycam</a> — AI 3D scanning app for LiDAR and photogrammetry capture, floor plans, and CAD exports.</li>
     <li><a href="https://www.realityscan.com/">RealityScan</a> — Epic's photogrammetry app for turning photos into 3D models on mobile and desktop.</li>
     <li><a href="https://superspl.at/editor">SuperSplat Editor</a> — Browser-based editor for viewing and editing 3D Gaussian Splats.</li>
-  </ul>
-  <h2>Whiteboard</h2>
-  <ul>
-    <li><a href="https://excalidraw.com/">Excalidraw</a> — Open-source hand-drawn style whiteboard for quick diagrams and sketches.</li>
-    <li><a href="https://www.figma.com/figjam/">FigJam</a> — Figma's collaborative whiteboard for brainstorming and planning.</li>
-    <li><a href="https://miro.com/">Miro</a> — Collaborative online whiteboard for teams with extensive integrations.</li>
-    <li><a href="https://www.tldraw.com/">tldraw</a> — Open-source infinite canvas whiteboard with a clean minimal interface.</li>
   </ul>
   <h2>Utility</h2>
   <ul>
@@ -732,6 +726,7 @@ const TOOLS = [
     { name: "Open Claw", url: "https://openclaw.ai/", d: "Open-source personal AI assistant that runs on your machine and works from any chat app.", p: "Free", m: true },
     { name: "Playwright", url: "https://playwright.dev/", d: "Cross-browser end-to-end testing and automation framework by Microsoft.", p: "Free", m: true },
     { name: "React Router", url: "https://reactrouter.com/", d: "Declarative routing library for React with nested routes and data loading.", p: "Free" },
+    { name: "Rex", url: "https://www.superlogical.com/rex", d: "Modern terminal from the makers of Ghostty that makes every machine feel local, on Mac, iPhone, iPad, Windows, and Linux.", p: "Free" },
     { name: "Replit", url: "https://replit.com/", d: "Browser-based platform where an AI agent builds and deploys apps for you.", p: "Free & Paid", m: true },
     { name: "Stitch", url: "https://stitch.google.com/", d: "Google's AI design tool that generates mobile and web UIs from prompts.", p: "Free", m: true },
     { name: "Paradev", url: "https://paradev.com/", d: "Open-source workspace for running Claude Code, Codex, and other agents in parallel, locally or in the cloud. Formerly Superset.", p: "Free & Paid" },
@@ -806,12 +801,6 @@ const TOOLS = [
     { name: "RealityScan", url: "https://www.realityscan.com/", d: "Epic's photogrammetry app for turning photos into 3D models on mobile and desktop.", p: "Free & Paid" },
     { name: "SuperSplat Editor", url: "https://superspl.at/editor", d: "Browser-based editor for viewing and editing 3D Gaussian Splats.", p: "Free" },
   ]},
-  { cat: "Whiteboard", tools: [
-    { name: "Excalidraw", url: "https://excalidraw.com/", d: "Open-source hand-drawn style whiteboard for quick diagrams and sketches.", p: "Free", m: true },
-    { name: "FigJam", url: "https://www.figma.com/figjam/", d: "Figma's collaborative whiteboard for brainstorming and planning.", p: "Free & Paid", m: true },
-    { name: "Miro", url: "https://miro.com/", d: "Collaborative online whiteboard for teams with extensive integrations.", p: "Free & Paid", m: true },
-    { name: "tldraw", url: "https://www.tldraw.com/", d: "Open-source infinite canvas whiteboard with a clean minimal interface.", p: "Free", m: true },
-  ]},
   { cat: "Utility", tools: [
     { name: "Color.review", url: "https://color.review/", d: "Tool for checking foreground/background color contrast accessibility.", p: "Free" },
     { name: "Easing Gradients", url: "https://larsenwork.com/easing-gradients/", d: "Tool for creating smooth, perceptually uniform CSS gradients.", p: "Free" },
@@ -849,6 +838,7 @@ const DIRECT_FAVICONS = {
 // Per-URL favicon overrides (when one entry on a host needs a different icon)
 const URL_FAVICONS = {
   'https://www.youtube.com/watch?v=tRsQsTMvPNg': '/claude-favicon.ico',
+  'https://www.superlogical.com/rex': '/rex-icon.png',
 };
 
 // Sites with broken favicons — show first letter on a neutral background
@@ -881,10 +871,10 @@ function getFaviconUrl(url, name) {
 const DARK_FAVICONS = new Set([
   'recent.design','www.bezi.com','splice.com','zed.dev',
   'www.hudsandguis.com','interfaceingame.com','www.clo3d.com',
-  'www.depthkit.tv','tldraw.com','github.com',
+  'www.depthkit.tv','github.com',
   'www.sidefx.com','derivative.ca',
   'www.fmod.com','localsend.org','arc.net',
-  'cables.gl','www.tldraw.com','excalidraw.com',
+  'cables.gl',
   'motion-primitives.com','www.fancycomponents.dev','lumalabs.ai',
   'mobbin.com','www.realityscan.com',
   'v0.app',

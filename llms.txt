@@ -64,6 +64,7 @@ Website: https://thegardencode.com/
 - Playwright (https://playwright.dev/) — Cross-browser end-to-end testing and automation framework by Microsoft. Free. MCP.
 - React Router (https://reactrouter.com/) — Declarative routing library for React with nested routes and data loading. Free.
 - Replit (https://replit.com/) — Browser-based platform where an AI agent builds and deploys apps for you. Free & Paid. MCP.
+- Rex (https://www.superlogical.com/rex) — Modern terminal from the makers of Ghostty that makes every machine feel local, on Mac, iPhone, iPad, Windows, and Linux. Free.
 - Stitch (https://stitch.google.com/) — Google's AI design tool that generates mobile and web UIs from prompts. Free. MCP.
 - Superpowers (https://github.com/obra/superpowers) — Composable skills system for coding agents — structured workflow from brainstorming to code review with TDD, subagent dispatch, and git worktrees. Free.
 - Tailwind CSS (https://tailwindcss.com/) — Utility-first CSS framework for building custom designs without leaving your HTML. Free.
@@ -134,12 +135,6 @@ Website: https://thegardencode.com/
 - Polycam (https://poly.cam/) — AI 3D scanning app for LiDAR and photogrammetry capture, floor plans, and CAD exports. Free & Paid.
 - RealityScan (https://www.realityscan.com/) — Epic's photogrammetry app for turning photos into 3D models on mobile and desktop. Free & Paid.
 - SuperSplat Editor (https://superspl.at/editor) — Browser-based editor for viewing and editing 3D Gaussian Splats. Free.
-
-## Whiteboard
-- Excalidraw (https://excalidraw.com/) — Open-source hand-drawn style whiteboard for quick diagrams and sketches. Free. MCP.
-- FigJam (https://www.figma.com/figjam/) — Figma's collaborative whiteboard for brainstorming and planning. Free & Paid. MCP.
-- Miro (https://miro.com/) — Collaborative online whiteboard for teams with extensive integrations. Free & Paid. MCP.
-- tldraw (https://www.tldraw.com/) — Open-source infinite canvas whiteboard with a clean minimal interface. Free. MCP.
 
 ## Utility
 - Color.review (https://color.review/) — Tool for checking foreground/background color contrast accessibility. Free.
